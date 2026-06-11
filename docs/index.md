@@ -3,9 +3,9 @@
 layout: home
 
 hero:
-  name: "ZAGARO WebApp Project"
-  text: "VitePress使用した簡単な静的サイト"
-  tagline: My great project tagline
+  name: "ZAGARO Portfolio Starter"
+  text: "Markdownだけで簡単にサイトを作成！"
+  tagline: "VitePressは、Viteをベースにした静的サイトジェネレーターで、ドキュメントやブログなどのサイトを簡単に構築できます。"
   actions:
     - theme: brand
       text: Markdown Examples
@@ -13,13 +13,16 @@ hero:
     - theme: alt
       text: API Examples
       link: /api-examples
+    - theme: alt
+      text: このテキストを変えると？
+      link: /self-introduction
 
 features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - title: 自己紹介を書く
+    details: 自分の興味、学んでいること、得意なことをMarkdownで整理してみましょう。
+  - title: 制作物をまとめる
+    details: 授業・サークル・個人開発で作ったものを、ポートフォリオに使える形で残します。
+  - title: Web公開の流れを知る
+    details: VitePressを使ってローカルでサイトを確認し、GitHub Pagesで公開する流れを体験します。
 ---
 

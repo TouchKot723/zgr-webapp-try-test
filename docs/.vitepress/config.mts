@@ -2,27 +2,34 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "ZAGARO WebApp Project",
+  title: "ZAGARO Portfolio Starter",
   description: "VitePress使用した簡単な静的サイト",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Examples', link: '/markdown-examples' }
+      { text: 'ホーム', link: '/' },
+      { text: '自己紹介', link: '/self-introduction' },
+      { text: '記述例', link: '/markdown-examples' }
     ],
 
     sidebar: [
       {
-        text: 'Examples',
+        text: 'はじめに',
         items: [
-          { text: 'Markdown Examples', link: '/markdown-examples' },
-          { text: 'Runtime API Examples', link: '/api-examples' }
+          { text: '自己紹介', link: '/self-introduction' }
+        ]
+      },
+      {
+        text: '記述例',
+        items: [
+          { text: 'Markdownの使い方', link: '/markdown-examples' },
+          { text: 'Runtime APIの使い方(今回は不使用)', link: '/api-examples' }
         ]
       }
     ],
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
+      { icon: 'github', link: 'https://github.com/uos-zagaro-eng' }
     ]
   }
 })

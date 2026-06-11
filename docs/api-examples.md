@@ -3,6 +3,11 @@ outline: deep
 ---
 
 # Runtime API Examples
+::: warning
+本体験会では以下の記事は使用しませんが、VitePressのRuntime APIを使用することで、サイト全体や現在のページに関するデータにアクセスしたり、テーマの機能を拡張したりすることができます。興味がある方はぜひドキュメントを読んでみてください。
+:::
+
+
 
 This page demonstrates usage of some of the runtime APIs provided by VitePress.
 

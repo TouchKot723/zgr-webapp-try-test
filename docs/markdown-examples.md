@@ -1,85 +1,275 @@
-# Markdown Extension Examples
+# Markdownチートシート
 
-This page demonstrates some of the built-in markdown extensions provided by VitePress.
+Markdownは、文章をシンプルな記法で装飾できる書き方です。
+VitePressでは、Markdownで書いた内容がそのままWebページとして表示されます。
 
-## Syntax Highlighting
+---
 
-VitePress provides Syntax Highlighting powered by [Shiki](https://github.com/shikijs/shiki), with additional features like line-highlighting:
+## 見出し
 
-**Input**
+```md
+# 見出し1
+
+## 見出し2
+
+### 見出し3
+```
+
+表示例:
+
+# 見出し1
+
+## 見出し2
+
+### 見出し3
+
+---
+
+## 段落
+
+```md
+これは1つ目の段落です。
+
+空行を入れると、別の段落になります。
+```
+
+表示例:
+
+これは1つ目の段落です。
+
+空行を入れると、別の段落になります。
+
+---
+
+## 改行
+
+```md
+文の最後に半角スペースを2つ入れると、  
+改行できます。
+```
+
+表示例:
+
+文の最後に半角スペースを2つ入れると、
+改行できます。
+
+---
+
+## 箇条書き
+
+```md
+- HTML
+- CSS
+- JavaScript
+```
+
+表示例:
+
+* HTML
+* CSS
+* JavaScript
+
+---
+
+## 番号付きリスト
+
+```md
+1. GitHubアカウントを作る
+2. リポジトリをcloneする
+3. Markdownを編集する
+```
+
+表示例:
+
+1. GitHubアカウントを作る
+2. リポジトリをcloneする
+3. Markdownを編集する
+
+---
+
+## 強調
+
+```md
+**太字**
+
+*斜体*
+
+~~取り消し線~~
+```
+
+表示例:
+
+**太字**
+
+*斜体*
+
+~~取り消し線~~
+
+---
+
+## リンク
+
+```md
+[GitHub](https://github.com/)
+```
+
+表示例:
+
+[GitHub](https://github.com/)
+
+---
+
+## 画像
+
+```md
+![画像の説明](./images/sample.png)
+```
+
+画像ファイルを使う場合は、`public` フォルダや画像用フォルダに配置します。
+
+---
+
+## 引用
+
+```md
+> これは引用です。
+> メモや補足を書きたいときに使えます。
+```
+
+表示例:
+
+> これは引用です。
+> メモや補足を書きたいときに使えます。
+
+---
+
+## インラインコード
+
+```md
+`npm run docs:dev` を実行します。
+```
+
+表示例:
+
+`npm run docs:dev` を実行します。
+
+---
+
+## コードブロック
 
 ````md
-```js{4}
-export default {
-  data () {
-    return {
-      msg: 'Highlighted!'
-    }
-  }
-}
+```js
+console.log("Hello, VitePress!");
 ```
 ````
 
-**Output**
+表示例:
 
-```js{4}
-export default {
-  data () {
-    return {
-      msg: 'Highlighted!'
-    }
-  }
-}
+```js
+console.log("Hello, VitePress!");
 ```
 
-## Custom Containers
+---
 
-**Input**
+## 区切り線
 
 ```md
-::: info
-This is an info box.
-:::
-
-::: tip
-This is a tip.
-:::
-
-::: warning
-This is a warning.
-:::
-
-::: danger
-This is a dangerous warning.
-:::
-
-::: details
-This is a details block.
-:::
+---
 ```
 
-**Output**
+表示例:
 
-::: info
-This is an info box.
-:::
+---
 
-::: tip
-This is a tip.
-:::
+## 表
 
-::: warning
-This is a warning.
-:::
+```md
+| 項目 | 内容 |
+| --- | --- |
+| 名前 | ZAGARO |
+| 技術 | VitePress |
+| 目的 | ポートフォリオ準備 |
+```
 
-::: danger
-This is a dangerous warning.
-:::
+表示例:
 
-::: details
-This is a details block.
-:::
+| 項目 | 内容               |
+| ---- | ------------------ |
+| 名前 | ZAGARO             |
+| 技術 | VitePress          |
+| 目的 | ポートフォリオ準備 |
 
-## More
+---
 
-Check out the documentation for the [full list of markdown extensions](https://vitepress.dev/guide/markdown).
+## よく使う組み合わせ
+
+### 自己紹介
+
+```md
+# 自己紹介
+
+こんにちは。ZAGARO所属の〇〇です。
+
+## 興味のある分野
+
+- Web開発
+- UI/UX
+- セキュリティ
+
+## 最近学んでいること
+
+ReactとGitHubの使い方を学んでいます。
+```
+
+---
+
+### 制作物紹介
+
+```md
+# 制作物紹介
+
+## Todoアプリ
+
+授業で作成したTodoアプリです。
+
+- 使用技術: HTML / CSS / JavaScript
+- 工夫した点: タスクの追加と削除をできるようにした
+- 今後やりたいこと: データを保存できるようにする
+```
+
+---
+
+### 学習メモ
+
+```md
+# 学習メモ
+
+## 今日学んだこと
+
+- Markdownで文章を書ける
+- VitePressでWebページとして表示できる
+- GitHubにpushすると変更を共有できる
+
+## 感想
+
+Markdownはシンプルなので、メモやドキュメントを書くときに便利だと思いました。
+```
+
+---
+
+## まず覚えるならこれだけ
+
+```md
+# 見出し
+
+文章を書きます。
+
+- 箇条書き
+- 箇条書き
+
+[リンク名](URL)
+
+`コード`
+
+**強調**
+```
