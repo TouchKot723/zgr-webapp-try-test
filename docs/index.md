@@ -3,7 +3,7 @@
 layout: home
 
 hero:
-  name: "ZAGARO Portfolio Starter"
+  name: "ZAGARO Portfolio Starter Test"
   text: "Markdownだけで簡単にサイトを作成！"
   tagline: "VitePressは、Viteをベースにした静的サイトジェネレーターで、ドキュメントやブログなどのサイトを簡単に構築できます。"
   actions:
@@ -14,7 +14,7 @@ hero:
       text: API Examples
       link: /api-examples
     - theme: alt
-      text: このテキストを変えると？
+      text: 自己紹介
       link: /self-introduction
 
 features:
