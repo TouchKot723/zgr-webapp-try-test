@@ -4,6 +4,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   title: "ZAGARO Portfolio Starter",
   description: "VitePress使用した簡単な静的サイト",
+  base: '/zgr-webapp-try-test/',
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
